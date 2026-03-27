@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run product-service",
+      "type": "java",
+      "request": "launch",
+      "args": [
+        "--spring.profiles.active=default"
+      ],
+      "mainClass": "customer.product_service.Application",
+      "projectName": "product-service",
+      "preLaunchTask": "PreLaunchTask for Run product-service-1",
+      "cwd": "${workspaceFolder}/product-service",
+      "envFile": "${workspaceFolder}/product-service/env/.env1",
+      "env": {
+        "run.config": "{\"handlerId\":\"cap_java_run_config_handler_id\",\"runnableId\":\"{\\\"projectPath\\\":\\\"/home/user/projects/product-service\\\",\\\"profileName\\\":\\\"default\\\"}\"}"
+      }
+    }
+  ]
+}
